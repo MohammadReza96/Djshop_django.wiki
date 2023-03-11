@@ -1,4 +1,4 @@
-# this is register page
+## this is **register page**
 <img width="1440" alt="Screenshot 1401-12-20 at 03 23 24" src="https://user-images.githubusercontent.com/108836322/224451342-a17b20ec-d827-4d74-b3c8-3cfe43795958.png">
 
 ## the user name must be unique so if some use a user_name that is used by other , that person can not sign up with that user_name
